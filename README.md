@@ -151,7 +151,7 @@
 ## android 
 
 - [nicocart/snug-win](https://github.com/nicocart/snug-win) - 让远程 Windows 在任意设备上获得原生级体验。支持 UU远程 与 CrossDesk 的显示与触控增强：手机、平板、电脑各有专属屏幕，画面铺满、字号随屏，原生触屏手势，App 资源库。Make your remote Windows native on any device: display & touch enhancements for UU Remote & CrossDesk, wi
-- [zephyr4123/snug](https://github.com/zephyr4123/snug) - 让远程 Mac 在任意设备上获得原生级体验。支持 UU远程、CrossDesk 与向日葵（官方适配版）的显示与触控增强：手机、平板、电脑各有专属屏幕，画面铺满、字号随屏，原生触屏手势，App 资源库。Make your remote Mac native on any device: display and touch enhancements for UU Remote, CrossDesk a
+- [zephyr4123/snug](https://github.com/zephyr4123/snug) - 让远程 Mac 在任意设备上获得原生级体验。支持 UU远程、CrossDesk、连连控与向日葵（官方适配版）的显示与触控增强：手机、平板、电脑各有专属屏幕，画面铺满、字号随屏，原生触屏手势，App 资源库。Make your remote Mac native on any device: display and touch enhancements for UU Remote, CrossDes
 - [gkd-kit/gkd](https://github.com/gkd-kit/gkd) - 基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 | An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules
 - [tldr-pages/tldr](https://github.com/tldr-pages/tldr) - Collaborative cheatsheets for console commands 📚.
 - [ZCShou/GoGoGo](https://github.com/ZCShou/GoGoGo) - 一个基于 Android 调试 API + 百度地图实现的虚拟定位工具，并且同时实现了一个可以自由移动的摇杆
@@ -167,7 +167,7 @@
 ## productivity 
 
 - [nicocart/snug-win](https://github.com/nicocart/snug-win) - 让远程 Windows 在任意设备上获得原生级体验。支持 UU远程 与 CrossDesk 的显示与触控增强：手机、平板、电脑各有专属屏幕，画面铺满、字号随屏，原生触屏手势，App 资源库。Make your remote Windows native on any device: display & touch enhancements for UU Remote & CrossDesk, wi
-- [zephyr4123/snug](https://github.com/zephyr4123/snug) - 让远程 Mac 在任意设备上获得原生级体验。支持 UU远程、CrossDesk 与向日葵（官方适配版）的显示与触控增强：手机、平板、电脑各有专属屏幕，画面铺满、字号随屏，原生触屏手势，App 资源库。Make your remote Mac native on any device: display and touch enhancements for UU Remote, CrossDesk a
+- [zephyr4123/snug](https://github.com/zephyr4123/snug) - 让远程 Mac 在任意设备上获得原生级体验。支持 UU远程、CrossDesk、连连控与向日葵（官方适配版）的显示与触控增强：手机、平板、电脑各有专属屏幕，画面铺满、字号随屏，原生触屏手势，App 资源库。Make your remote Mac native on any device: display and touch enhancements for UU Remote, CrossDes
 - [Flow-Launcher/Flow.Launcher](https://github.com/Flow-Launcher/Flow.Launcher) - :mag: Quick file search & app launcher for Windows with community-made plugins
 
 ## windows 
@@ -190,17 +190,17 @@
 
 ## macos 
 
-- [zephyr4123/snug](https://github.com/zephyr4123/snug) - 让远程 Mac 在任意设备上获得原生级体验。支持 UU远程、CrossDesk 与向日葵（官方适配版）的显示与触控增强：手机、平板、电脑各有专属屏幕，画面铺满、字号随屏，原生触屏手势，App 资源库。Make your remote Mac native on any device: display and touch enhancements for UU Remote, CrossDesk a
+- [zephyr4123/snug](https://github.com/zephyr4123/snug) - 让远程 Mac 在任意设备上获得原生级体验。支持 UU远程、CrossDesk、连连控与向日葵（官方适配版）的显示与触控增强：手机、平板、电脑各有专属屏幕，画面铺满、字号随屏，原生触屏手势，App 资源库。Make your remote Mac native on any device: display and touch enhancements for UU Remote, CrossDes
 - [tldr-pages/tldr](https://github.com/tldr-pages/tldr) - Collaborative cheatsheets for console commands 📚.
 - [tw93/Pake](https://github.com/tw93/Pake) - Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.
 
 ## swift 
 
-- [zephyr4123/snug](https://github.com/zephyr4123/snug) - 让远程 Mac 在任意设备上获得原生级体验。支持 UU远程、CrossDesk 与向日葵（官方适配版）的显示与触控增强：手机、平板、电脑各有专属屏幕，画面铺满、字号随屏，原生触屏手势，App 资源库。Make your remote Mac native on any device: display and touch enhancements for UU Remote, CrossDesk a
+- [zephyr4123/snug](https://github.com/zephyr4123/snug) - 让远程 Mac 在任意设备上获得原生级体验。支持 UU远程、CrossDesk、连连控与向日葵（官方适配版）的显示与触控增强：手机、平板、电脑各有专属屏幕，画面铺满、字号随屏，原生触屏手势，App 资源库。Make your remote Mac native on any device: display and touch enhancements for UU Remote, CrossDes
 
 ## swiftui 
 
-- [zephyr4123/snug](https://github.com/zephyr4123/snug) - 让远程 Mac 在任意设备上获得原生级体验。支持 UU远程、CrossDesk 与向日葵（官方适配版）的显示与触控增强：手机、平板、电脑各有专属屏幕，画面铺满、字号随屏，原生触屏手势，App 资源库。Make your remote Mac native on any device: display and touch enhancements for UU Remote, CrossDesk a
+- [zephyr4123/snug](https://github.com/zephyr4123/snug) - 让远程 Mac 在任意设备上获得原生级体验。支持 UU远程、CrossDesk、连连控与向日葵（官方适配版）的显示与触控增强：手机、平板、电脑各有专属屏幕，画面铺满、字号随屏，原生触屏手势，App 资源库。Make your remote Mac native on any device: display and touch enhancements for UU Remote, CrossDes
 
 ## awesome-list 
 
